@@ -1,0 +1,13 @@
+{
+  "validation_rules": {
+    "nip": {
+      "pattern": "^EMP-\\d{5}$",
+      "message": "NIP must be in format: EMP-12345"
+    },
+    "salary": {
+      "min": 1000000,
+      "max": 100000000,
+      "message": "Salary must be between 1,000,000 and 100,000,000"
+    }
+  }
+}

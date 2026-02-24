@@ -1,0 +1,6 @@
+/vendor/
+/writable/*
+!writable/.htaccess
+.env
+/public/uploads/
+/node_modules/
